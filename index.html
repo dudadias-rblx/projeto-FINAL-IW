@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js" integrity="sha384-89aa4glufciPv46aKltztWQEmk+Tu9W2RhzXr6VcnUUEub7F8+06RcL2RYLCOHUq" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+
+    <title>Projeto Final - IW</title>
+</head>
+<body>
+
+
+
+
+
+
+<!--PROFESSORA!!!! todos os comentários nesse projeto foram deixados POR MIM maria eduarda, não foi IA!! Coloquei esses comentarios pq tava ficando louca de tao dificil que estava de identificar de qual jogo era cada card kkkk-->
+
+
+
+
+
+
+<!--Navbar (BOOTSTRAP)-->
+    <nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+
+    <a href="index.html"></a><img src="img/console.jpeg" alt="ConsoleLogo" class="navbar-img">
+
+    <h2 class="navbar-brand">Achei GAME</h2>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+        </li>
+        
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Explorar
+          </a>
+
+          <ul class="dropdown-menu">
+            <li class="generos">Gêneros</li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="acao.html">Ação</a></li>
+            <li><a class="dropdown-item" href="aventura.html">Aventura</a></li>
+            <li><a class="dropdown-item" href="fps.html">FPS</a></li>
+            <li><a class="dropdown-item" href="rpg.html">RPG</a></li>
+            <li><a class="dropdown-item" href="indie.html">Indie</a></li>
+            <li><a class="dropdown-item" href="casual.html">Casual</a></li>
+            <li><a class="dropdown-item" href="simulacao.html">Simulação</a></li>
+            <li><a class="dropdown-item" href="terror.html">Terror</a></li>
+            <li><a class="dropdown-item" href="esportes.html">Esportes</a></li>
+            <li><a class="dropdown-item" href="sandbox.html">Sandbox</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li class="generos">Plataformas</li>
+              <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="playstation.html">Playstation</a></li>
+            <li><a class="dropdown-item" href="xbox.html">Xbox</a></li>
+            <li><a class="dropdown-item" href="nintendo-switch.html">Nintendo Switch</a></li>
+            <li><a class="dropdown-item" href="pc.html">PC</a></li>
+            <li><a class="dropdown-item" href="mobile.html">Mobile</a></li>
+          </ul>
+        </li>
+
+         <li class="nav-item">
+          <a class="nav-link" href="">Lançamentos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" aria-disabled="true">Sobre</a>
+        </li>
+      </ul>
+
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Buscar jogos.." aria-label="Search"/>
+        <button class="btn btn-outline-success btn-buscar" type="submit">Procurar</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<h1 class="titulo">Bem-vindo ao Achei GAME!</h1>
+<h2 class="subtitulo">Encontre seus jogos favoritos, do seu gênero preferido, do jeitinho que você quiser! 💜</h2>
+<h2 class="tendencias"> Tendências! 🔥 </h2>
+
+
+<!--CARDS<!-->
+
+<!--card do fortnite-->
+<div class="ordem-cards">
+
+<div class="card" style="width: 18rem;">
+  <img src="img/fortnite.jpeg" class="card-img-top" alt="fortnite">
+<hr class="card-hr">
+  <div class="card-body">
+    <h5 class="card-title">Fortnite</h5>
+    <p class="card-text">Sobreviva, construa e vença o battle royale mais famoso do mundo. Grátis e com novidades a cada temporada!</p>
+  </div>
+
+  <ul class="list-group list-group-flush">
+    <li class="list-group-item">Preço: Grátis</li>
+    <li class="list-group-item">Plataforma: PC, PlayStation, Xbox, Nintendo Switch</li>
+    <li class="list-group-item">Gênero: Ação; Battle Royale; FPS</li>
+  </ul>
+
+  <div class="card-button">
+  <a href="https://www.fortnite.com/?lang=pt-BR" class="btn btn-outline-success btn-roxo w-100">Ver mais</a>
+  </div>
+</div>
+
+<!--card do roblox-->
+
+<div class="card" style="width: 18rem;">
+  <img src="img/roblox.avif" class="card-img-top" alt="roblox">
+<hr class="card-hr">
+  <div class="card-body">
+    <h5 class="card-title">Roblox</h5>
+    <p class="card-text">Aventura, corrida, simulação, terror... no Roblox tem de tudo! Escolha um mundo, personalize seu avatar e jogue com os amigos, ou crie o seu próprio jogo.</p>
+  </div>
+
+  <ul class="list-group list-group-flush">
+    <li class="list-group-item">Preço: Grátis</li>
+    <li class="list-group-item">Plataforma: PC, PlayStation, Xbox</li>
+    <li class="list-group-item">Gênero: Sandbox, multiplayer</li>
+  </ul>
+
+  <div class="card-button">
+  <a href="https://www.roblox.com/pt/home" class="btn btn-outline-success btn-roxo w-100">Ver mais</a>
+  </div>
+</div>
+
+<!--card do GTA VI-->
+
+<div class="card" style="width: 18rem;">
+  <img src="img/gta6.avif" class="card-img-top" alt="gta6">
+<hr class="card-hr">
+  <div class="card-body">
+    <h5 class="card-title">GTA VI</h5>
+    <p class="card-text">A volta de Grand Theft Auto em um mundo aberto gigante. Viva uma história de crime em Vice City, ao lado da dupla Lucia e Jason.</p>
+  </div>
+
+  <ul class="list-group list-group-flush">
+    <li class="list-group-item">Preço: R$ 449,90</li>
+    <li class="list-group-item">Plataforma: PlayStation 5</li>
+    <li class="list-group-item">Gênero: Ação, Aventura</li>
+  </ul>
+
+  <div class="card-button">
+  <a href="https://www.rockstargames.com/VI" class="btn btn-outline-success btn-roxo w-100">Ver mais</a>
+  </div>
+</div>
+
+<!--card do just volleyball-->
+
+<div class="card" style="width: 18rem;">
+  <img src="img/justvolleyball.jpg" class="card-img-top" alt="justvolleyball">
+<hr class="card-hr">
+  <div class="card-body">
+    <h5 class="card-title">Just Volleyball</h5>
+    <p class="card-text">Saque, levante e corte! Em Just Volleyball, cada jogada é decidida por você, com mira no cursor e movimento manual. Monte seu time, personalize seu jogador e prove que é o rei da quadra.</p>
+  </div>
+
+  <ul class="list-group list-group-flush">
+    <li class="list-group-item">Preço: R$ 27,49</li>
+    <li class="list-group-item">Plataforma: PC</li>
+    <li class="list-group-item">Gênero: Esportes</li>
+  </ul>
+
+  <div class="card-button">
+  <a href="https://store.steampowered.com/app/5037200/just_volleyball/" class="btn btn-outline-success btn-roxo w-100">Ver mais</a>
+  </div>
+</div>
+
+<!--card do counter strike 2-->
+
+<div class="card" style="width: 18rem;">
+  <img src="img/cs2.jpeg" class="card-img-top" alt="counterstrike2">
+<hr class="card-hr">
+  <div class="card-body">
+    <h5 class="card-title">Counter-Strike 2</h5>
+    <p class="card-text">Plante a bomba ou desarme antes do tempo acabar! Em Counter-Strike 2, cada round conta, cada tiro importa e a comunicação com o time faz toda a diferença. Monte sua equipe e suba no ranking.</p>
+  </div>
+
+  <ul class="list-group list-group-flush">
+    <li class="list-group-item">Preço: Grátis</li>
+    <li class="list-group-item">Plataforma: PC</li>
+    <li class="list-group-item">Gênero: FPS </li>
+  </ul>
+
+  <div class="card-button">
+  <a href="https://www.counter-strike.net/cs2" class="btn btn-outline-success btn-roxo w-100">Ver mais</a>
+  </div>
+</div>
+
+<!--card do meccha cammeleon-->
+
+<div class="card" style="width: 18rem;">
+  <img src="img/mecchachameleon.jpg" class="card-img-top" alt="meccha_cammeleon">
+<hr class="card-hr">
+  <div class="card-body">
+    <h5 class="card-title">Meccha Chameleon</h5>
+    <p class="card-text">Seu camaleão nasce todo branco, e só você pode torná-lo invisível! Pinte seu corpo para imitar o cenário, escolha a pose perfeita e escape dos caçadores antes que o tempo acabe.</p>
+  </div>
+
+  <ul class="list-group list-group-flush">
+    <li class="list-group-item">Preço: R$ 23,49</li>
+    <li class="list-group-item">Plataforma: PC, Nintendo Switch</li>
+    <li class="list-group-item">Gênero: Casual</li>
+  </ul>
+
+  <div class="card-button">
+  <a href="https://store.steampowered.com/app/4704690/MECCHA_CHAMELEON/" class="btn btn-outline-success btn-roxo w-100">Ver mais</a>
+  </div>
+</div>
+
+<!--card do dead by daylight-->
+
+<div class="card" style="width: 18rem;">
+  <img src="img/deadbydaylight.jpeg" class="card-img-top" alt="dead_by_daylight">
+<hr class="card-hr">
+  <div class="card-body">
+    <h5 class="card-title">Dead by Daylight</h5>
+    <p class="card-text">Entre na Névoa e lute para sobreviver! Em Dead by Daylight, você pode ser um sobrevivente tentando consertar geradores e fugir, ou o assassino que não deixa ninguém escapar. Jogue com os amigos e enfrente personagens clássicos do terror.</p>
+  </div>
+
+  <ul class="list-group list-group-flush">
+    <li class="list-group-item">Preço: R$ 23,49</li>
+    <li class="list-group-item">Plataforma: PC, PlayStation, Xbox e Nintendo Switch</li>
+    <li class="list-group-item">Gênero: Terror, Multiplayer</li>
+  </ul>
+
+  <div class="card-button">
+  <a href="https://deadbydaylight.com/pt-br/" class="btn btn-outline-success btn-roxo w-100">Ver mais</a>
+  </div>
+</div>
+
+<!--card do stardew valley-->
+
+<div class="card" style="width: 18rem;">
+  <img src="img/stardewvalley.jpeg" class="card-img-top" alt="stardew_valley">
+<hr class="card-hr">
+  <div class="card-body">
+    <h5 class="card-title">Stardew Valley</h5>
+    <p class="card-text">Cultive, pesque, mine e construa sua própria fazenda em Stardew Valley! Trabalhe com os habitantes da cidade, descubra segredos e crie uma vida feliz na countryside.</p>
+  </div>
+
+  <ul class="list-group list-group-flush">
+    <li class="list-group-item">Preço: R$ 24,99</li>
+    <li class="list-group-item">Plataforma: PC, PlayStation, Xbox e Nintendo Switch</li>
+    <li class="list-group-item">Gênero: Simulação, RPG, Casual</li>
+  </ul>
+
+  <div class="card-button">
+  <a href="https://www.stardewvalley.net/" class="btn btn-outline-success btn-roxo w-100">Ver mais</a>
+  </div>
+</div>
+
+</div>
+
+<footer class="rodape">
+  <p class="rodape-nome">Achei GAME</p>
+  <p>Autor: Maria Eduarda Dias Romualdo - 1º Info, ETEC Antônio Furlan</p>
+  <p>Orientador(a): Débora Paulo Batista</p>
+</footer>
+
+
+</body>
+</html>

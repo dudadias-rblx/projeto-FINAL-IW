@@ -1,4 +1,3 @@
-# projeto-FINAL-IW
 Sobre o projeto - PROJETO FINAL IW
 
 O Achei GAME é um site criado para ajudar as pessoas a descobrirem jogos para jogar. Muitas vezes é difícil saber por onde começar com tantas opções disponíveis, então o site reúne jogos em destaque, lançamentos e categorias em um só lugar, de forma simples e visual!
